@@ -1,0 +1,15 @@
+# KukAi Browser
+
+Browser ringan dan responsif dari KukAi Kreator.
+Tutorial dan unduhan resmi ada di https://kuk.my.id/browser dan https://kuk.my.id/browserhp
+
+## Unduhan
+
+- Android: `KukAi-Browser-Android-2.1.apk` sekitar 1 MB untuk Android.
+- Windows: `KukAi-Browser-Windows-Setup-2.1.exe` sekitar 585 KB untuk Windows 10 ke atas.
+
+## Fitur
+
+Multi tab dan toolbar alamat dan banyak profil email dan situs favorit dan pembersih 1 klik login aman dan blokir iklan serta pop-up dasar dan mode malam dan PIN sidik jari Android dan Mode Baca dan tangkap layar dan Hemat RAM dan tab privat dan bookmark serta riwayat serta unduhan dan Cek IP dan cadangan Drive Android.
+
+Versi publik ini bersih tanpa VPN dan tanpa proxy pribadi.
