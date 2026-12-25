@@ -5,7 +5,7 @@ Tutorial dan unduhan resmi ada di https://kuk.my.id/browser dan https://kuk.my.i
 
 ## Unduhan
 
-- Android: `KukAi-Browser-Android-2.4.apk` sekitar 1 MB untuk Android.
+- Android: `KukAi-Browser-Android-2.5.apk` sekitar 1 MB untuk Android.
 - Windows: `KukAi-Browser-Windows-Setup-2.1.exe` sekitar 585 KB untuk Windows 10 ke atas.
 
 ## Fitur
