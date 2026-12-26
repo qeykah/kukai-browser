@@ -6,7 +6,7 @@ Tutorial dan unduhan resmi ada di https://kuk.my.id/browser dan https://kuk.my.i
 ## Unduhan
 
 - Android: `KukAi-Browser-Android-2.10.apk` sekitar 1 MB untuk Android.
-- Windows: `KukAi-Browser-Windows-Setup-2.2.exe` sekitar 599 KB untuk Windows 10 ke atas.
+- Windows: `KukAi-Browser-Windows-Setup-2.3.exe` sekitar 633 KB untuk Windows 10 ke atas.
 
 ## Fitur
 
@@ -14,6 +14,6 @@ Multi tab dan grup tab bernama berwarna yang bisa dibuka ditutup per grup dan te
 
 Android 2.10 memperbaiki unduhan agar benar-benar tersimpan di HP dan masuk Galeri. Video selesai disalin ke album Galeri KukAiBrowser di Movies/KukAiBrowser dan gambar ke Pictures/KukAiBrowser dan file lain ke folder Download publik lewat MediaStore Android. Unduhan blob dari halaman kini didukung lewat jembatan terbatas bertoken sekali pakai dengan batas ukuran dan jenis file aman. Android 2.9 memindahkan tombol muat ulang ke bilah bawah di samping angka tab. Android 2.8 menambah terjemahan halaman ke Indonesia dan blokir pelacak anti fingerprint dasar dan pengelola kata sandi terenkripsi Android Keystore dan Mode Baca ukuran huruf dan video mini PiP dan unduhan jeda lanjut dan peringatan situs berbahaya Safe Browsing dan upload file pemilih Android serta kamera dan galeri bila situs menerima gambar. Cuaca Tab Baru tidak lagi nempel logo. Belum teruji di HP pengguna.
 
-Windows 2.2 menambah terjemahan halaman ke Bahasa Indonesia dan blokir pelacak diperluas dan anti fingerprint dasar dan pengelola kata sandi aman terenkripsi DPAPI dan Mode Baca ukuran huruf A- A+ dan Video Mini PiP dan unduhan jeda lanjut batal dan peringatan situs berbahaya dan upload file dengan izin pengguna agar tombol Pilih File membuka pemilih file Windows. Belum teruji di Windows pengguna. Installer belum ditandatangani digital.
+Windows 2.3 memperbaiki startup agar jendela langsung merespons dan tidak Not Responding saat menyiapkan WebView2. Sesi sebelumnya dipulihkan sebagai tab placeholder ringan dan hanya tab aktif yang dimuat duluan dan tab lain baru dimuat saat dibuka. Batas menunggu mesin WebView2 15 detik lalu pesan gagal jelas dan tombol Coba Lagi Mesin Browser muncul. Terjemahan halaman yang sudah Bahasa Indonesia diberi pesan Halaman sudah Bahasa Indonesia dan terjemahan teks memakai Google Translate utama serta MyMemory cadangan. Unduhan tersimpan jelas ke folder Downloads Windows dengan menu buka folder dan buka file terakhir. Pembersih 1 Klik dan grup tab bernama berwarna ditambah. Fitur Windows sebelumnya tetap ada termasuk blokir pelacak dan anti fingerprint dasar dan pengelola kata sandi aman terenkripsi DPAPI dan Mode Baca ukuran huruf A- A+ dan Video Mini PiP dan unduhan jeda lanjut batal dan peringatan situs berbahaya dan upload file dengan izin pengguna. Pasang di atas Windows 2.2 tanpa hapus data. Belum teruji di Windows pengguna. Installer belum ditandatangani digital.
 
-Versi publik ini bersih tanpa VPN dan tanpa proxy pribadi.
+Versi publik ini bersih tanpa VPN bawaan dan tanpa preset proxy dan tanpa akun pengguna lain.
